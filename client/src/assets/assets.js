@@ -18,6 +18,7 @@ import cross_icon from './cross_icon.svg'
 import star_group from './star_group.png'
 import credit_star from './credit_star.svg'
 import profile_icon from './profile_icon.png'
+import profile_img_3 from './profile_img_3.png'
 
 export const assets = {
     logo,
@@ -34,7 +35,8 @@ export const assets = {
     cross_icon,
     star_group,
     credit_star,
-    profile_icon
+    profile_icon,
+    profile_img_3
 }
 
 export const stepsData = [
@@ -61,21 +63,21 @@ export const testimonialsData = [
         name:'Donald Jackman',
         role:'Graphic Designer',
         stars:5,
-        text:`I've been using bg.removal for nearly two years, primarily for Instagram, and it has been incredibly user-friendly, making my work much easier.`
+        text:`I've been using ImageIT for nearly two years, primarily for Pinterest, and it has been incredibly user-friendly, making my work much easier.`
     },
     {
         image:profile_img_2,
         name:'Richard Nelson',
         role:'Content Creator',
         stars:5,
-        text:`I've been using bg.removal for nearly two years, primarily for Instagram, and it has been incredibly user-friendly, making my work much easier.`
+        text:`ImageIT creates the best AI Images in seconds and that too even with very high resolutions.`
     },
     {
-        image:profile_img_1,
-        name:'Donald Jackman',
-        role:' Graphic Designer',
-        stars:5,
-        text:`I've been using bg.removal for nearly two years, primarily for Instagram, and it has been incredibly user-friendly, making my work much easier.`
+        image:profile_img_3,
+        name:'Maria Olivia',
+        role:'Software Engineer',
+        stars:4,
+        text:`I have been using ImageIT for a while now to generate AI images, whenever we need them for our projects.`
     },
 ]
 
