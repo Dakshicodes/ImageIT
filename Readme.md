@@ -104,6 +104,10 @@ RAZORPAY_KEY_SECRET=your_razorpay_secret
 
 ## Author
 
+## Website is live.
+🌐 Live Demo: https://imageit-frontend.onrender.com
+💻 GitHub: https://github.com/Dakshicodes/ImageIT
+
 Daksh Chauhan
 
 B.Tech Artificial Intelligence and Data Science
